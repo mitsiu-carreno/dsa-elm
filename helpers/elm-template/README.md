@@ -42,4 +42,10 @@ elm-test
 ```bash
 elm init
 
+elm-review init
+cd review
+elm install jfmengels/elm-review-common
+elm install jfmengels/elm-review-unused
+# Add rules from https://package.elm-lang.org/packages/jfmengels/elm-review-common/latest/
+
 ```
