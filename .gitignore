@@ -1,0 +1,5 @@
+.DS_store
+.presenterm*
+
+# elm-package generated files
+elm-stuff
