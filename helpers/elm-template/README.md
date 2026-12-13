@@ -10,18 +10,10 @@ elm-format src/ --validate
 # Linux & Windows
 elm-review
 ```
-```bash
-# Linux
-elm-review --template jfmengels/elm-review-common/example --rules NoMissingTypeAnnotation,NoMissingTypeAnnotationInLetIn
-# Windows Powershell
-elm-review --template jfmengels/elm-review-common/example --rules "NoMissingTypeAnnotation,NoMissingTypeAnnotationInLetIn"
-# Windows cmd
-elm-review --template jfmengels/elm-review-common/example --rules NoMissingTypeAnnotation,NoMissingTypeAnnotationInLetIn
-```
 - Build
 ```bash
 # Linux
-elm make src/*
+elm make src/* --output=/dev/null
 # Windows
 elm make src/<file>.elm
 ```
@@ -48,4 +40,5 @@ elm install jfmengels/elm-review-common
 elm install jfmengels/elm-review-unused
 # Add rules from https://package.elm-lang.org/packages/jfmengels/elm-review-common/latest/
 
+elm-test init
 ```
