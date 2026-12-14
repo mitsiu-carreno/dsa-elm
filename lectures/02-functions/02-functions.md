@@ -86,10 +86,18 @@ Homeworks
 ===
 **2. Install NodeJS**
 https://nodejs.org/en/download
-<!-- column_layout: [3,2] -->
-<!-- column: 0 -->
 ![](./assets/node-install.png)
-<!-- column: 1 -->
+
+Homeworks
+===
+**2.1 Install NodeJS**
+https://nodejs.org/en/download
+1. Accept terms
+2. Choose a destination (Default is ok)
+3. Custom setup (Default is Ok)
+4. Automatically install the necesarry tools. `Not required`
+5. Install
+
 Verify your installation with these two commands:
 ```bash
 node --version
@@ -99,8 +107,28 @@ npm --version
 
 Homeworks
 ===
+
+**2.2 Problems with powershell commands (Optional)**
+```ps1
+npm : File <PATH>
+cannot be loaded because running scripts is disabled on this system.
+
+CategoryInfo          : SecurityError
+FullyQualifiedErrorId : UnauthorizedAccess
+```
+Open powershell with admin privileges, then close and reopen
+```ps1
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+```
+
+Homeworks
+===
 **3. Install Elm**
 https://guide.elm-lang.org/install/elm.html
+
+1. Choose destination (Default is ok)
+2. Choose components (Select all)
+3. Start Menu folder (Default is ok)
 
 ```bash
 #In a terminal (powershell) verify your installation with:
@@ -115,23 +143,7 @@ npm install -g elm-test elm-format elm-review
 
 Homeworks
 ===
-
-**3.2 Problems with elm --version**
-If you get an error like:
-```ps1
-elm : File C:\Users\<username>\AppData\Roaming\npm\elm.ps
-cannot be loaded because running scripts is disabled on this system.
-CategoryInfo          : SecurityError
-FullyQualifiedErrorId : UnauthorizedAccess
-```
-Run a powershell window with admin privileges, then reopen
-```ps1
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
-```
-
-Homeworks
-===
-**3.3 Editor integration**
+**3.2 Editor integration**
 You can find a lot of elm integrations for your text editor at:
 **https://github.com/elm/editor-plugins**
 
@@ -144,7 +156,7 @@ This is VS-Code Plugin:
 
 Homeworks
 ===
-**3.3.1 VS-Code**
+**3.2.1 VS-Code**
 1. File -> Preferences -> Settings
 2. Search settings: "@lang:elm"
 3. Editor: Format On Save
@@ -167,7 +179,6 @@ Homeworks
 - Practice PascalCase with shift key
 
 **7. Upskill your english**
-
 
 
 <!-- end_slide -->
