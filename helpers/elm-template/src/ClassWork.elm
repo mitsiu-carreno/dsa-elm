@@ -1,1 +1,1 @@
-module ClassWork exposing (..)
+module Classwork exposing (..)
