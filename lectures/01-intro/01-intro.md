@@ -116,6 +116,22 @@ For the next four-month period on all your clases you'll have **NO** required at
 
 Wellness
 ===
+If you've been `struggling` with your code related classes I have great news for you.
+
+<!-- pause -->
+
+If you've been `succedding` with your code related classes I have some great news for you.
+
+<!-- pause -->
+If you've been `struggling` with english I have **horrible** news for you. 
+
+<!-- pause -->
+This class will be **like no other**, the things you will be learning are like nothing you know, it's a fresh start!
+
+And either if you struggled or succeded with code you are going to have to put a lot of effort!
+
+Wellness
+===
 The things you will learn in this class are important, but remember that **it's just a class**. If you're sleeping 4 hours at night, skipping meals or otherwise compromising your health for the sake of this class, **something is wrong**.
 
 Take care of yourself if you are experiencing difficulties, dont hesitate to reach out **talk to me**. I am a **full-time professor and can find my at my cubicule.** 

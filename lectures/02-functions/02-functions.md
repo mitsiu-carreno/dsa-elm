@@ -82,11 +82,16 @@ Homeworks
 ===
 **1. Bring your computer on all session**       
 
+Homeworks
+===
 **2. Install NodeJS**
 https://nodejs.org/en/download
+<!-- column_layout: [3,2] -->
+<!-- column: 0 -->
+![](./assets/node-install.png)
+<!-- column: 1 -->
 Verify your installation with these two commands:
 ```bash
-# In a terminal (powershell) run: 
 node --version
 
 npm --version
@@ -98,7 +103,7 @@ Homeworks
 https://guide.elm-lang.org/install/elm.html
 
 ```bash
-#In a terminal (powershell) run:
+#In a terminal (powershell) verify your installation with:
 elm --version
 ```
 
@@ -108,21 +113,61 @@ Run the command:
 npm install -g elm-test elm-format elm-review
 ```
 
+Homeworks
+===
+
+**3.2 Problems with elm --version**
+If you get an error like:
+```ps1
+elm : File C:\Users\<username>\AppData\Roaming\npm\elm.ps
+cannot be loaded because running scripts is disabled on this system.
+CategoryInfo          : SecurityError
+FullyQualifiedErrorId : UnauthorizedAccess
+```
+Run a powershell window with admin privileges, then reopen
+```ps1
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+```
+
+Homeworks
+===
+**3.3 Editor integration**
+You can find a lot of elm integrations for your text editor at:
+**https://github.com/elm/editor-plugins**
+
+<!-- column_layout: [1,2] -->
+<!-- column: 0 -->
+This is VS-Code Plugin:
+**https://marketplace.visualstudio.com/items?itemName=Elmtooling.elm-ls-vscode**
+<!-- column: 1 -->
+![](./assets/elm_tooling.png)
+
+Homeworks
+===
+**3.3.1 VS-Code**
+1. File -> Preferences -> Settings
+2. Search settings: "@lang:elm"
+3. Editor: Format On Save
 
 Homeworks
 ===
 **4. Understand your terminal path:**
 - `cd <path>` Change to a specific directory
-- `cd ..` Go to parent directory 
-- `pwd` Print current directory 
+- `cd ..` Go to parent directory
+- `pwd` Print current directory
 
 **5. Basics of your code editor:**
 - Know `filename` and `file path` of open file
 
+Homeworks
+===
 **6. Master your keyword**
-- How to keypress () [] {} - > 
+- How to keypress () [] {} - > < | \
 - https://monkeytype.com/
 - Practice PascalCase with shift key
+
+**7. Upskill your english**
+
 
 
 <!-- end_slide -->
