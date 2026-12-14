@@ -55,7 +55,7 @@ Here are a few ideas of operations you should be fairly confortable doing in you
 
 Shared Slides
 ===
-All this slides will be shared, as well as source code and extra material so here's my recommendation:
+All this slides as well as source code and extra material can be found at **https://github.com/mitsiu-carreno/dsa-elm** so here's my recommendation:
 - Take hand written notes on a notebook
 - Write down definitions
 - Write down examples or analogies which makes sense to you
@@ -97,10 +97,22 @@ Tokens are earned by showing interest in the class, this broad concept can be im
 Wellness
 ===
 I would like you to think of the classroom as
-<!-- pause -->
+<!-- column_layout: [2,1] -->
+<!-- column: 0 -->
 ![](./assets/gym.png)
+<!-- column: 1 -->
 <!-- pause -->
 I am a guide, the effort and payback is all yours.
+
+Wellness
+===
+We are part of an experiment involving all your classes!
+
+For the next four-month period on all your clases you'll have **NO** required attendance, that means:
+- No punishment for skipping classes
+- No abscence justification
+- You are still required to deliver all your formative evidences
+- Your professors still will call attendance for `statistical purposes only`
 
 Wellness
 ===
@@ -368,10 +380,10 @@ Math & Expression & Number & Variable & Operator & Function & Value \\
 \end{tabular}
 \end{table}
 ```
-<!-- column_layout: [1,1] -->
+<!-- column_layout: [2,1] -->
 <!-- column: 0 -->
 ```bash 
-# Start a repl session
+# Start a repl (Read Eval Print Loop) session
 elm repl
 # End a repl session
 :quit
@@ -629,7 +641,7 @@ Homeworks
 https://guide.elm-lang.org/install/elm.html
 
 ```bash
-#In a terminal (powershell) run:
+#In a terminal (powershell) verify your installation with:
 elm --version
 ```
 
@@ -639,13 +651,48 @@ Run the command:
 npm install -g elm-test elm-format elm-review
 ```
 
+Homeworks
+===
+
+**3.2 Problems with elm --version**
+If you get an error like:
+```ps1
+elm : File C:\Users\<username>\AppData\Roaming\npm\elm.ps
+cannot be loaded because running scripts is disabled on this system.
+CategoryInfo          : SecurityError
+FullyQualifiedErrorId : UnauthorizedAccess
+```
+Run a powershell window with admin privileges, then reopen
+```ps1
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+```
+
+Homeworks
+===
+**3.3 Editor integration**
+You can find a lot of elm integrations for your text editor at:
+**https://github.com/elm/editor-plugins**
+
+<!-- column_layout: [1,2] -->
+<!-- column: 0 -->
+This is VS-Code Plugin:
+**https://marketplace.visualstudio.com/items?itemName=Elmtooling.elm-ls-vscode**
+<!-- column: 1 -->
+![](./assets/elm_tooling.png)
+
+Homeworks
+===
+**3.3.1 VS-Code**
+1. File -> Preferences -> Settings
+2. Search settings: "@lang:elm"
+3. Editor: Format On Save
 
 Homeworks
 ===
 **4. Understand your terminal path:**
 - `cd <path>` Change to a specific directory
-- `cd ..` Go to parent directory 
-- `pwd` Print current directory 
+- `cd ..` Go to parent directory
+- `pwd` Print current directory
 
 **5. Basics of your code editor:**
 - Know `filename` and `file path` of open file
@@ -653,7 +700,7 @@ Homeworks
 Homeworks
 ===
 **6. Master your keyword**
-- How to keypress () [] {} - > 
+- How to keypress () [] {} - > < | \
 - https://monkeytype.com/
 - Practice PascalCase with shift key
 
