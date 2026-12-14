@@ -484,3 +484,90 @@ Hint: Try using String.toInt to convert it to an integer?
 Lab
 ===
 
+```d2 +render
+hw: Did you make your homework?
+hw.shape : diamond
+
+lps: Open a terminal 
+hw -> lps : yes
+rip : Go to 192\.168\.8\.XXX\n\nUser\: <your ip>\nPass: <your choice>
+hw -> rip : no
+
+cd: cd to the repo\ncd <path/to/repo>/lectures/02-functions/lab/
+lps -> cd
+rip -> cd
+``` 
+
+Lab - Elm project Anatomy
+===
+Let's list the files on our current directory:
+```bash
+ls
+```
+- `src` folder to write our code
+- `elm.json` is the file describing all libraries required for our project to run.
+- `test` folder with unit testing
+- `review` folder with code quality assurance rules 
+
+Lab - elm repl integration
+==
+1- Let's open the file **src/Classwork.elm** and write our double function:
+```elm
+module Classwork exposing (..)
+
+
+double : number -> number
+double x =
+    x * 2
+```
+Elm repl integration
+===
+
+2- Once our changes are saved:
+```bash
+elm repl
+
+import Classwork
+
+Classwork.double
+
+Classwork.double 2
+```
+
+Lab - Professional code - Valid code
+===
+Let's begin by making sure our code is valid elm code
+```bash
+```
+
+Lab - Professional code - Formatter
+===
+Having correct code is not enough, we are going to enforce a specific writing code style:
+
+```bash
+# Linux & Windows
+# Check if our code complies the standarized elm rules:
+elm-format src/ --validate
+# Apply the format rules and modify our files:
+elm-format src/ 
+```
+
+Justification: If we all write using the same style, it's easier to read eachothers code.
+
+Lab - Professional code - Formatter
+===
+
+Code style might be a new concept to you, let me give you some examples:
+```diff
+
+```
+
+
+Lab - More Functions
+===
+1. A new function "square" that takes a number and square's it (x^2)
+<!-- new_line -->
+2. A new function called "greet" so that it receives a String name and return "Hello " + name
+<!-- new_line -->
+3. A new function "above5 : number -> Bool" that evaluates if a given number is greater than (>) 5
+
