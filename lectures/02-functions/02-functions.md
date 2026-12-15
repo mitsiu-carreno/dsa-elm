@@ -544,26 +544,82 @@ Lab
 hw: Did you make your homework?
 hw.shape : diamond
 
-lps: Open a terminal 
-hw -> lps : yes
 rip : Go to 192\.168\.8\.XXX\n\nUser\: <your ip>\nPass: <your choice>
 hw -> rip : no
 
-cd: cd to the repo\ncd <path/to/repo>/lectures/02-functions/lab/
-lps -> cd
+cd: open your terminal in the repo\ncd <path/to/repo>/lectures/02-functions/lab/
+hw -> cd : yes
 rip -> cd
 ``` 
+Lab - Destination: our lab
+===
+**VS code**
+- Open the folder `<path/to/repo>/lectures/` in vs code
+
+![](./assets/vs-folder.png)
+
+Lab - Destination: our lab
+===
+**VS code**
+
+- Open a new terminal
+
+![](./assets/vs-term-1.png)
+
+Lab - Destination: our lab
+===
+**VS code**
+- Choose between Powershell or cmd
+
+![](./assets/vs-term-2.png)
+
+Lab - Destination: our lab
+===
+**File explorer and Powershell**
+- Secondary click "Abrir en terminal"
+
+![](./assets/open-ps-1.png)
+
+Lab - Destination: our lab
+===
+**File explorer and Powershell**
+![](./assets/open-ps-2.png)
+
+Lab - Destination: our lab
+===
+**File explorer and cmd**
+- Click path bar
+
+![](./assets/open-cmd-1.png)
+
+Lab - Destination: our lab
+===
+**File explorer and cmd**
+- Erase current path and write "cmd"
+
+![](./assets/open-cmd-2.png)
+
+Lab - Destination: our lab
+===
+**File explorer and cmd**
+![](./assets/open-cmd-3.png)
+
 
 Lab - Elm project Anatomy
 ===
 Let's list the files on our current directory:
 ```bash
 ls
+# Or traverse your filesystem with:
+cd 02-functions/lab # Move inside the directories
+cd .. # Go to patern directory
 ```
 - `src` folder to write our code
 - `elm.json` is the file describing all libraries required for our project to run.
 - `test` folder with unit testing
 - `review` folder with code quality assurance rules 
+
+ 
 
 Lab - elm repl integration
 ==
