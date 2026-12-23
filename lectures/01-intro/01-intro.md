@@ -496,8 +496,8 @@ We can exemplify **values** for each data type:
 True &: Bool \\
 1 &: Int \\
 3.14 &: Float \\ 
-'a' &: Char \\
-''abc'' &: String
+\text{`a'} &: Char \\
+\text{``abc''} &: String
 \end{align}
 ```
 
@@ -567,8 +567,8 @@ Anyone can figure out a valid expression with **++**?
 ===
 ```latex +render
 \begin{align}
-''Hello''  : String++  ''world'' &: String \Longrightarrow \\
-''Helloworld'' &: String 
+\text{``Hello''}  : String++  \text{``world''} &: String \Longrightarrow \\
+\text{``Helloworld''} &: String 
 \end{align}
 ```
 
@@ -578,10 +578,10 @@ Anyone can figure out a valid expression with **++**?
 Finally let's analyze the expression:
 ```latex +render +width:35%
 \begin{align}
-''Hello'' ++ 2 \\
-''Hello'' ++ 2 :& appendable \\
+\text{``Hello''} ++ 2 \\
+\text{``Hello''} ++ 2 :& appendable \\
 if \\
-''Hello'' :& appendable ✅\\
+\text{``Hello''} :& appendable ✅\\
 and \\
 2 :& appendable ❌
 \end{align}

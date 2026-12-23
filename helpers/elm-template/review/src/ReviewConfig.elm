@@ -11,6 +11,8 @@ when inside the directory containing this file.
 
 -}
 
+--import RequireFunctionSignature
+
 import NoMissingTypeAnnotation
 import NoMissingTypeAnnotationInLetIn
 import NoUnused.Parameters
@@ -24,4 +26,11 @@ config =
     , NoMissingTypeAnnotationInLetIn.rule
     , NoUnused.Parameters.rule
     , NoUnused.Variables.rule
+
+    {-
+       , RequireFunctionSignature.rule
+           "Classwork"
+           "buildMatricula"
+           "Int -> String"
+    -}
     ]
