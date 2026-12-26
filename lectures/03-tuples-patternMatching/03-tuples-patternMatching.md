@@ -423,5 +423,317 @@ Constrained.appendable -> Primitives.String
 ```
 Tuples
 ===
-Tuples package two or three expressions into a single expression. The type of a tuple records the number of components and each of their types.
+Tuples package **two or three expressions into a single expression**. The type of a tuple records the number of components and each of their types.
+
+```elm
+(1, "Hola") : (number, String)
+
+(False, '@') : (Bool, Char)
+
+("1", '1', 1.0) : (String, Char, Float)
+```
+
+Tuples
+===
+Tuples allow's us to send two or three expressions into a function:
+```elm
+add2 (x, y) = 
+    x + y
+```
+What is add2 type annotation?
+<!-- pause -->
+```elm
+add2 : (number, number) -> number
+```
+
+Tuples
+===
+What's this experssion type annotation?
+<!-- column_layout: [1,1] -->
+<!-- column: 0 -->
+```elm
+(1.0, "A")
+```
+```elm
+('A', 3.12, False)
+```
+```elm
+('A', "3.12", "")
+```
+<!-- column: 1 -->
+<!-- pause -->
+```elm
+(Float, String)
+```
+<!-- pause -->
+```elm
+(Char, Float, Bool)
+```
+<!-- pause -->
+```elm
+(Char,String,String)
+```
+
+Tuples
+===
+Parenthesis matter! The type **(Char, Float, Bool)**
+```elm
+('A', 3.12, False)
+```
+Is different than **(Char,(Float,Bool))**
+```elm
+('A', (3.12, False))
+```
+These are different values!
+
+Tuples
+===
+Let's write a function that build our matricula again:
+
+```latex +render
+\begin{align}
+buildMatricula2\ (\text{``UP''}, 25, \text{``0001''}) &\Longrightarrow \text{``UP250001''} \\
+buildMatricula2\ (\text{``UP''}, 25, \text{``0002''}) &\Longrightarrow \text{``UP250002''} \\
+\end{align}
+```
+
+What's buildMatricula2 type annotation?
+<!-- pause -->
+```elm
+buildMatricula2 : (String, Int, String) -> String
+```
+Let's make the function definition together
+
+Tuples
+===
+```elm
+buildMatricula2 : (String, Int, String) -> String
+buildMatricula2 (uniId, generation, studId) =
+    uniId 
+    ++ (String.fromInt generation) 
+    ++ studId
+```
+
+Tuples
+===
+Ok this implementation works but can you spot the **bug**?:
+```elm
+buildMatricula2 ("UP", 25, "00001")
+```
+<!-- pause -->
+```elm
+buildMatricula2 ("UP", 25, "00001")
+"UP2500001"
+```
+Tuples
+===
+We used a tuple to create the function buildMatricula2, but we used a string for the studId can you create buildMatricula3 so that:
+
+```latex +render
+\begin{align}
+buildMatricula2\ (\text{``UP''}, 25, 1) &\Longrightarrow \text{``UP250001''} \\
+buildMatricula2\ (\text{``UP''}, 25, 2) &\Longrightarrow \text{``UP250002''} \\
+\end{align}
+```
+
+Here's buildMatricula3 type annotation
+```elm
+buildMatricula3 : (String, Int, Int) -> String
+```
+
+Tuples
+===
+\* You'll find handy the function     
+`String.padLeft : Int -> Char -> String -> String`
+
+```latex +render
+\begin{align}
+String.padLeft\ 4 \text{`A'} \text{``''} &\Longrightarrow \text{``AAAA''} \\
+\\
+String.padLeft\ 4 \text{`@'} \text{``h''} &\Longrightarrow \text{``@@@h''} \\
+\\
+String.padLeft\ 4 \text{`!'} \text{``hola''} &\Longrightarrow \text{``hola''} \\
+\end{align}
+```
+<!-- pause -->
+```latex +render
+\begin{align}
+String.padLeft\ 4 \text{`0'} (String.fromInt\ 1) &\Longrightarrow String.padLeft\ 4 \text{`0'} \text{``1''} \\
+&\Longrightarrow \text{``0001''}
+\end{align}
+```
+
+<!-- end_slide -->
+<!-- jump_to_middle -->
+<!-- alignment: center -->
+2. Polymorphic types
+
+Anyone wants a token?
+===
+What is polymorphism?
+<!-- pause -->
+Probably your answer is related to Object Oriented Programming. But in this programming style (functional programming) is something else
+
+Anyone wants a token?
+===
+```elm
+mystery x = 
+    x + 3
+```
+<!-- pause -->
+Ok what is this a variable or a function?
+<!-- pause -->
+- A function
+<!-- pause -->
+What's it's type annotation?
+<!-- pause -->
+- mystery : number -> number
+<!-- pause -->
+How did we knew it's type annotation?
+<!-- pause -->
+- Addition (+) only is accepted on numbers
+
+Anyone wants `10` tokens?
+===
+But what happens if we strip all hints on the possible operations on x?
+```elm
+mystery2 x = 
+    x
+```
+What's it's type annotation?
+<!-- pause -->
+<!-- column_layout: [1,1] -->
+<!-- column: 0 -->
+```latex +render
+\begin{align}
+\text{mystery2 } : \alpha  -> \alpha \\
+\end{align}
+```
+<!-- column: 1 -->
+```elm
+mystery2 : a -> a
+mystery2 x = 
+    x
+```
+
+Polymorphism
+===
+For all types **a**, mystery2 has type **a -> a**  
+```elm
+mystery2 : a -> a
+mystery2 x = 
+    x
+
+mystery2 True       -- a instantiated to Bool
+mystery2 2.5        -- a instantiated to Float
+mystery2 "hola"     -- a instantiated to String
+mystery2 'C'        -- a instantiated to Char
+```
+
+Polymorphism
+===
+What about the following expression:
+```elm
+mystery3 (x, y) = 
+    y
+```
+Whats its type annotation?
+<!-- pause -->
+<!-- column_layout: [1,1] -->
+<!-- column: 0 -->
+```latex +render
+\begin{align}
+\text{mystery3 } : (\alpha, \beta)  -> \beta \\
+\end{align}
+```
+<!-- column: 1 -->
+```elm
+mystery3 (a, b) -> b
+mystery3 (x, y) = 
+    y
+```
+
+Polymorphism
+===
+```elm
+mystery3 (a, b) -> b
+mystery3 (x, y) = 
+    y
+```
+The first element of the tuple can be anything, but it shouldnt restrict the second:
+
+```elm
+mystery3 (True, 1.0)
+mystery3 ("Ok", False)
+mystery3 ('#', '2')
+```
+
+Polymorphism
+===
+We can impose restrictions on our parameters but that's an explicit decition
+```elm
+mystery4 (a, a) -> a
+mystery4 (x, y) = 
+    y
+```
+
+```elm
+mystery4 (True, 1.0)    -- ❌
+mystery4 ("Ok", False)  -- ❌
+mystery4 ('#', '2')     -- ✅
+```
+
+<!-- end_slide -->
+<!-- jump_to_middle -->
+<!-- alignment: center -->
+3. Pattern Matching
+
+Patterns
+===
+A **pattern** is a way to describe the form of a value. A value can either match to a pattern, or not.
+
+The goal is that patterns should be used to describe the values that you are interested in.
+
+We already kinda used some patterns, when we expressed that a function receives a tuple
+```elm
+buildMatricula2 : (String, Int, String) -> String
+buildMatricula2 (uniId, generation, studId) =
+    uniId 
+    ++ (String.fromInt generation) 
+    ++ studId
+```
+
+
+
+Another usefull structure are case expressions:
+<!-- column_layout: [1,1] -->
+<!-- column: 0 -->
+```latex +render
+\begin{align}
+\text{case } e1 &: \alpha \text{of} \\
+pat1 &: \alpha \text{->} \\
+& e2 : \beta
+\\
+pat2 &: \alpha \text{->} \\
+& e3 : \beta
+\end{align}
+```
+<!-- column: 1 -->
+Notice that all possible values of type alpha must be evaluated consider:
+```elm 
+caseExample : Int -> Bool
+caseExample num =
+    case num of
+        3 ->
+            True
+```
+<!-- pause -->
+```elm
+        _ ->
+            False
+```
+
+<!-- reset_layout -->
+<!-- end_slide -->
+
 

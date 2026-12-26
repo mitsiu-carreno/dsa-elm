@@ -69,6 +69,7 @@ Course Requirements
 - Commitment
 - Computers ready to share screen
 - NodeJs Installed (1st homework)
+- You at least have one homework, re-read the class presentation
 
 **Optional but recommended:**
 - Physical notebooks
@@ -135,6 +136,8 @@ Wellness
 The things you will learn in this class are important, but remember that **it's just a class**. If you're sleeping 4 hours at night, skipping meals or otherwise compromising your health for the sake of this class, **something is wrong**.
 
 Take care of yourself if you are experiencing difficulties, dont hesitate to reach out **talk to me**. I am a **full-time professor and can find my at my cubicule.** 
+
+If you reach out to help you I'll always start by asking, at which point you started struggling, the clearer the better, try the exercises described during lecture, things will get harder fast. 
 
 Let's make a plan to help you succeed.
 

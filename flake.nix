@@ -19,7 +19,10 @@
           hash = "sha256-pCbkfRTLoFiKqBR1rcMroku/BFIJ0MVg0KiaXE88NNA=";
         };
 
-        nativeBuildInputs = [ pkgs.gzip ];
+        nativeBuildInputs = [
+          pkgs.gzip
+          pkgs.makeWrapper
+        ];
 
         dontUnpack = true;
 
@@ -27,6 +30,9 @@
           mkdir -p $out/bin
           gzip -dc "$src" > $out/bin/elm
           chmod +x $out/bin/elm
+
+          wrapProgram $out/bin/elm \
+            --prefix PATH : ${pkgs.lib.makeBinPath [ pkgs.nodejs ]}
         '';
 
         meta.mainProgram = "elm";
